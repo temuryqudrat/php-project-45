@@ -1,14 +1,16 @@
+.PHONY: install brain-games validate lint brain-even
+
 install:
-	php C:\xampp\php\composer.phar install
+	composer install
 
 brain-games:
-	"C:/xampp/php/php.exe" bin/brain-games
+	php bin/brain-games
 
 validate:
-	"C:/xampp/php/php.exe" "C:/xampp/php/composer.phar" validate
+	composer validate
 
 lint:
-	"C:/xampp/php/php.exe" vendor/bin/phpcs --standard=PSR12 src bin
+	php vendor/bin/phpcs --standard=PSR12 src bin
 
 brain-even:
-	"C:/xampp/php/php.exe" bin/brain-even
+	php bin/brain-even
