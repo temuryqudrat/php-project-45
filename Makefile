@@ -1,4 +1,4 @@
-.PHONY: install brain-games validate lint brain-even
+.PHONY: install brain-games validate lint brain-even brain-calc brain-gcd brain-progression brain-prime
 
 install:
 	composer install
@@ -14,3 +14,15 @@ lint:
 
 brain-even:
 	php bin/brain-even
+
+brain-calc:
+	php bin/brain-calc
+
+brain-gcd:
+	php bin/brain-gcd
+
+brain-progression:
+	php bin/brain-progression
+
+brain-prime:
+	php bin/brain-prime

@@ -1,1 +1,7 @@
 /vendor/
+/.idea/
+/.claude/
+/.codex/
+/.agents/
+/AGENTS.md
+/learning-context/
