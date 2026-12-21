@@ -1,6 +1,0 @@
-{"version": 2, "width": 90, "height": 24}
-[2e-06, "o", "$ ./bin/brain-games\r\n"]
-[0.019337, "o", "Welcome to the Brain Games!\r\n"]
-[0.01977, "o", "May I have your name? "]
-[0.440152, "o", "Tirion\r\n"]
-[0.440172, "o", "Hello, Tirion!\r\n"]

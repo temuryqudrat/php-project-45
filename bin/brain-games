@@ -1,8 +1,8 @@
 #!/usr/bin/env php
 <?php
 
-require_once sprintf('%s/vendor/autoload.php', dirname(__DIR__));
-
 use function BrainGames\Cli\greeting;
+
+require_once __DIR__ . '/../src/bootstrap.php';
 
 greeting();

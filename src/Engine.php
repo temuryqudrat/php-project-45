@@ -2,29 +2,31 @@
 
 namespace BrainGames\Engine;
 
-use function BrainGames\Cli\greeting;
+use function cli\line;
+use function cli\prompt;
 
 const ROUNDS_COUNT = 3;
 
 /** @param callable(): array{string, string} $generateRound */
 function run(string $description, callable $generateRound): void
 {
-    $name = greeting();
-    echo "{$description}\n";
+    line('Welcome to the Brain Games!');
+    $name = prompt('May I have your name?', false, ' ');
+    line($description);
 
     for ($round = 0; $round < ROUNDS_COUNT; $round++) {
         [$question, $correctAnswer] = $generateRound();
-        echo "Question: {$question}\n";
-        $answer = \cli\prompt('Your answer:', false, ' ');
+        line("Question: {$question}");
+        $answer = prompt('Your answer:', false, ' ');
 
         if ($answer !== $correctAnswer) {
-            echo "'{$answer}' is the wrong answer ;(. The correct answer was '{$correctAnswer}'.\n";
-            echo "Let's try again, {$name}!\n";
+            line("'{$answer}' is the wrong answer ;(. The correct answer was '{$correctAnswer}'.");
+            line("Let's try again, {$name}!");
             return;
         }
 
-        echo "Correct!\n";
+        line("Correct!");
     }
 
-    echo "Congratulations, {$name}!\n";
+    line("Congratulations, {$name}!");
 }

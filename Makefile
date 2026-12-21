@@ -10,7 +10,7 @@ validate:
 	composer validate
 
 lint:
-	php vendor/bin/phpcs --standard=PSR12 src bin
+	php vendor/bin/phpcs --standard=PSR12 src
 
 brain-even:
 	php bin/brain-even

@@ -1,8 +1,8 @@
 #!/usr/bin/env php
 <?php
 
-require_once sprintf('%s/vendor/autoload.php', dirname(__DIR__));
+use function BrainGames\Games\Even\run;
 
-use function BrainGames\Games\Even\even;
+require_once __DIR__ . '/../src/bootstrap.php';
 
-even();
+run();

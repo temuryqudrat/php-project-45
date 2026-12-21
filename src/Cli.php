@@ -2,10 +2,12 @@
 
 namespace BrainGames\Cli;
 
-function greeting(): string
+use function cli\line;
+use function cli\prompt;
+
+function greeting(): void
 {
-    echo "Welcome to the Brain Games!\n";
-    $name = \cli\prompt('May I have your name?', false, ' ');
-    echo "Hello, {$name}!\n";
-    return $name;
+    line("Welcome to the Brain Games!");
+    $name = prompt('May I have your name?', false, ' ');
+    line("Hello, {$name}!");
 }

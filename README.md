@@ -22,15 +22,13 @@ make brain-games
 
 Игры можно запустить командой из таблицы или напрямую из `bin`, например `./bin/brain-even`.
 
-| Игра | Запуск | Демонстрация |
-| --- | --- | --- |
-| Чётное ли число? | `make brain-even` | [Победа и ошибка](docs/brain-even.cast) |
-| Калькулятор | `make brain-calc` | [Победа и ошибка](docs/brain-calc.cast) |
-| НОД | `make brain-gcd` | [Победа и ошибка](docs/brain-gcd.cast) |
-| Арифметическая прогрессия | `make brain-progression` | [Победа и ошибка](docs/brain-progression.cast) |
-| Простое ли число? | `make brain-prime` | [Победа и ошибка](docs/brain-prime.cast) |
-
-[Пример приветствия](docs/brain-games.cast). Чтобы посмотреть запись игры, запусти, например, `asciinema play docs/brain-even.cast`.
+| Игра | Запуск |
+| --- | --- |
+| Чётное ли число? | `make brain-even` |
+| Калькулятор | `make brain-calc` |
+| НОД | `make brain-gcd` |
+| Арифметическая прогрессия | `make brain-progression` |
+| Простое ли число? | `make brain-prime` |
 
 ## Проверка
 

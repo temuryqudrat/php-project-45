@@ -2,8 +2,9 @@
 
 namespace BrainGames\Games\Prime;
 
-use function BrainGames\Engine\run;
+use function BrainGames\Engine\run as runGame;
 
+const DESCRIPTION = 'Answer "yes" if given number is prime. Otherwise answer "no".';
 const MIN_NUMBER = 1;
 const MAX_NUMBER = 100;
 
@@ -23,9 +24,9 @@ function isPrime(int $number): bool
     return true;
 }
 
-function prime(): void
+function run(): void
 {
-    run('Answer "yes" if given number is prime. Otherwise answer "no".', function (): array {
+    runGame(DESCRIPTION, function (): array {
         $number = random_int(MIN_NUMBER, MAX_NUMBER);
         $answer = isPrime($number) ? 'yes' : 'no';
 
