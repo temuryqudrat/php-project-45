@@ -12,6 +12,7 @@ function run(string $description, callable $generateRound): void
 {
     line('Welcome to the Brain Games!');
     $name = prompt('May I have your name?', false, ' ');
+    line("Hello, {$name}!");
     line($description);
 
     for ($round = 0; $round < ROUNDS_COUNT; $round++) {
